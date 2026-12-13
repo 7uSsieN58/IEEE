@@ -1,7 +1,216 @@
-/* External CSS: اكتب الستايل هنا */
-
+/*
+Notes:
+  1. use inline-block
+  2. class=promo -> display:none
+  3. class=ghost -> visibility:hidden
+  4.  - % : Used to set the Container width as a percentage of its parent element.
+      - px : Used to set the maximum width (max-width) of the Container.
+      - rem : Used to define font sizes.
+      - em : Used to define padding, especially inside buttons.
+      - vh : Used to set the Hero section height based on the viewport height.
+      - vw : Used to set the Hero section padding based on the viewport width.
+  5. colors: #0f172a dark blue
+             #38bdf8 Grow(word), button
+             #6366f1 light purple
+             #f8fafc white
+             #cbd5e1 bluer white
+             #475569 idk what the hell is that
+*/
+:root{
+  --dark-blue: #0f172a;
+  --sky: #38bdf8;
+  --light-purple: #6366f1;
+  --white: #f8fafc;
+  --gray-like: #475569;
+}
+body{
+  background-color: var(--white);
+}
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: monospace;
+}
+.promo{
+  display: none;
+}
+.ghost{
+  visibility: hidden;
+}
+.site-header{
+  background-color: var(--dark-blue);
+  padding: 1em 4em;
+  vertical-align: middle;
+}
+.site-header .brand{
+  display: inline-block;
+  width: 15%;
+}
+.site-header .brand img{
+  width: 100%;
+}
+.site-header .main-nav{
+  width: 50%;
+  display: inline-block;
+  /* transform: translateX(750px);
+  transform: translatey(-20px); */
+  transform: translate(750px, -15px);
+}
+.site-header .main-nav ul{
+  list-style: none;
+}
+.site-header .main-nav ul li{
+  display: inline-block;
+  margin-left: 30px;
+}
+.site-header .main-nav ul a{
+  text-decoration: none;
+  font-size: 19px;
+  color: #b6c2d3;
+}
+/* ////////////////////   hero section   ///////////////////////// */
+.hero{
+  background-image: url(images/hero.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  width: 100vw;
+  height: 90vh;
+  text-align: center;
+  padding-top: 200px;
+  *{
+    margin-bottom: 30px;
+  }
+}
+.hero h1{
+  color: var(--white);
+  font-size: 70px;
+}
+.hero span{
+  color: var(--sky);
+}
+.hero p{
+  color: rgba(255, 255, 255, 0.658);
+  font-size: 25px;
+  width: 50%;
+  text-align: center;
+  margin: 0 auto 70px;
+
+}
+.hero a{
+  text-decoration: none;
+  padding: 15px 25px;
+  font-size: 18px;
+  font-weight: 600;
+  border: 1px solid var(--sky);
+  border-radius: 5px;
+  background-color: var(--sky);
+  color: var(--dark-blue);
+}
+.hero .btn-outline{
+  background-color: #0f172a00;
+  color: var(--white);
+  border: 1px solid var(--white);
+  margin-left: 10px;
+}
+/* /////////////////   features   /////////////////// */
+.features{
+  text-align: center;
+  padding: 100px 0;
+  background-color: #8233bf26;
+}
+.features h2{
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+.features p{
+  color: var(--gray-like);
+  font-size: larger;
+}
+.features .section-sub{
+  margin-bottom: 50px;
+}
+.features .card {
+  background-color: white;
+  width: 300px;
+  padding: 35px 20px;
+  text-align: start;
+  display: inline-block;
+  border-radius: 10px;
+}
+.features .card-1 {
+  border-top: 5px solid var(--light-purple);
+}
+.features .card-2 {
+  border-top: 5px solid var(--sky);
+  margin-left: 20px;
+}
+.features .card-3 {
+  border-top: 5px solid #d25b85;
+  margin-left: 20px;
+}
+.features .card .num{
+  color: var(--light-purple);
+}
+.features .card h3{
+  margin: 15px 0;
+  font-size: 25px;
+}
+/* //////////  skills /////////// */
+.skills {
+  text-align: center;
+  padding: 100px;
+}
+.skills h2{
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+.skills ul{
+  list-style: none;
+}
+.skills li{
+  display: inline-block;
+  padding: 10px 20px;
+  margin-left: 20px;
+  background-color: #d0d0d0;
+  color: var(--light-purple);
+  border: 1px solid rgba(0, 0, 0, 0.5);
+  border-radius: 30px;
+  font-weight: 800;
+  font-size: 18px;
+}
+/* ////////  ready?  //////// */
+.cta{
+  padding: 100px 0;
+  text-align: center;
+  background: linear-gradient(to bottom right, var(--light-purple), var(--sky));
+  color: white;
+  p{
+    font-size: 22px;
+    color: rgba(255, 255, 255, 0.677);
+    margin-bottom: 30px;
+  }
+}
+.cta h2{
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+.cta a{
+  text-decoration: none;
+  display: inline-block;
+  color: var(--light-purple);
+  padding: 15px 30px;
+  font-size: 22px;
+  background-color: var(--white);
+  border: none;
+  border-radius: 10px;
+}
+/* ////////////  footer /////////// */
+.site-footer{
+  background-color: var(--dark-blue);
+  text-align: center;
+  color: var(--gray-like);
+  padding: 20px;
 }
