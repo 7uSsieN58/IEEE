@@ -53,12 +53,12 @@ body{
 .site-header .main-nav{
   width: 50%;
   display: inline-block;
-  /* transform: translateX(750px);
-  transform: translatey(-20px); */
   transform: translate(750px, -15px);
+  width: fit-content;
 }
 .site-header .main-nav ul{
   list-style: none;
+  width: fit-content;
 }
 .site-header .main-nav ul li{
   display: inline-block;
@@ -66,7 +66,7 @@ body{
 }
 .site-header .main-nav ul a{
   text-decoration: none;
-  font-size: 19px;
+  font-size: 1.5rem;
   color: #b6c2d3;
 }
 /* ////////////////////   hero section   ///////////////////////// */
@@ -76,24 +76,23 @@ body{
   background-size: cover;
   background-repeat: no-repeat;
   background-attachment: scroll;
-  width: 100vw;
   height: 90vh;
   text-align: center;
-  padding-top: 200px;
+  padding-top: 15em;
   *{
     margin-bottom: 30px;
   }
 }
 .hero h1{
   color: var(--white);
-  font-size: 70px;
+  font-size: 5rem;
 }
 .hero span{
   color: var(--sky);
 }
 .hero p{
   color: rgba(255, 255, 255, 0.658);
-  font-size: 25px;
+  font-size: 2rem;
   width: 50%;
   text-align: center;
   margin: 0 auto 70px;
@@ -101,8 +100,8 @@ body{
 }
 .hero a{
   text-decoration: none;
-  padding: 15px 25px;
-  font-size: 18px;
+  padding: 1em 2em;
+  font-size: 1.3rem;
   font-weight: 600;
   border: 1px solid var(--sky);
   border-radius: 5px;
@@ -118,16 +117,16 @@ body{
 /* /////////////////   features   /////////////////// */
 .features{
   text-align: center;
-  padding: 100px 0;
+  padding: 8em 0;
   background-color: #8233bf26;
 }
 .features h2{
-  font-size: 40px;
+  font-size: 3rem;
   margin-bottom: 20px;
 }
 .features p{
   color: var(--gray-like);
-  font-size: larger;
+  font-size: 1.6rem;
 }
 .features .section-sub{
   margin-bottom: 50px;
@@ -135,7 +134,7 @@ body{
 .features .card {
   background-color: white;
   width: 300px;
-  padding: 35px 20px;
+  padding: 1em 2em;
   text-align: start;
   display: inline-block;
   border-radius: 10px;
@@ -153,18 +152,19 @@ body{
 }
 .features .card .num{
   color: var(--light-purple);
+  font-size: 1.2rem;
 }
 .features .card h3{
   margin: 15px 0;
-  font-size: 25px;
+  font-size: 2rem;
 }
 /* //////////  skills /////////// */
 .skills {
   text-align: center;
-  padding: 100px;
+  padding: 8em;
 }
 .skills h2{
-  font-size: 30px;
+  font-size: 3rem;
   margin-bottom: 30px;
 }
 .skills ul{
@@ -172,37 +172,37 @@ body{
 }
 .skills li{
   display: inline-block;
-  padding: 10px 20px;
+  padding: 1em 1.5em;
   margin-left: 20px;
   background-color: #d0d0d0;
   color: var(--light-purple);
   border: 1px solid rgba(0, 0, 0, 0.5);
   border-radius: 30px;
   font-weight: 800;
-  font-size: 18px;
+  font-size: 1.2rem;
 }
 /* ////////  ready?  //////// */
 .cta{
-  padding: 100px 0;
+  padding: 8em;
   text-align: center;
   background: linear-gradient(to bottom right, var(--light-purple), var(--sky));
   color: white;
   p{
-    font-size: 22px;
+    font-size: 1.6rem;
     color: rgba(255, 255, 255, 0.677);
     margin-bottom: 30px;
   }
 }
 .cta h2{
-  font-size: 30px;
+  font-size: 3rem;
   margin-bottom: 20px;
 }
 .cta a{
   text-decoration: none;
   display: inline-block;
   color: var(--light-purple);
-  padding: 15px 30px;
-  font-size: 22px;
+  padding: 0.5em 1em;
+  font-size: 1.6rem;
   background-color: var(--white);
   border: none;
   border-radius: 10px;
@@ -212,5 +212,6 @@ body{
   background-color: var(--dark-blue);
   text-align: center;
   color: var(--gray-like);
-  padding: 20px;
+  padding: 1em;
+  font-size: 1.2rem;
 }
